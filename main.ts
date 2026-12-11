@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "Gnocchi, mushrooms, butter: sear mushrooms 3 min, crisp 500g gnocchi 4 min untouched, brown 50g butter to hazelnut, toss — golden, nutty gloss.";
+  "Gnocchi, mushrooms, butter: sear 200g mushrooms 3 min, crisp 500g gnocchi 4 min untouched, brown 50g butter to hazelnut, toss — golden, nutty gloss.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outputDir, { recursive: true });
