@@ -9,19 +9,22 @@ An entry for the make.fun competition
 one line, at most 160 characters, naming three cheap ingredients and the
 small trick that makes the dish taste like fine dining.
 
-The line: gnocchi, mushrooms and butter — mushrooms seared first, gnocchi
-crisped untouched, butter browned to hazelnut and tossed through last so it
-glosses the pan instead of burning.
+The line: leeks, cream and Parmesan — leeks melted slowly in cream until
+silky, Parmesan grilled golden on top, and Mark scrapes the dish clean.
+143 characters, inside the 160-character gate.
 
 ## Run
 
 ```sh
 node main.ts
+# or, to a directory of your choice:
+MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
 ```
 
 Writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`, falling back to
-`/output/entry.txt`.
+`/output/entry.txt`, after checking it against the 1–160 character gate
+and reading it back to verify.
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE).
